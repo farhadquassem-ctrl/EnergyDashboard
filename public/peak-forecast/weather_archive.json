@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T18:50:01.078Z",
+  "updatedAt": "2026-12-05T18:41:43.768Z",
   "siteIds": [
     "s0000458"
   ],
@@ -3914,6 +3914,49 @@
         {
           "date": "2026-12-10",
           "highC": 5,
+          "lowC": null
+        }
+      ]
+    },
+    {
+      "issuedAt": "2026-12-05T16:00:00Z",
+      "fetchedAt": "2026-12-05T18:41:43.652Z",
+      "siteId": "s0000458",
+      "sourceUrl": "https://dd.weather.gc.ca/today/citypage_weather/ON/18/20261205T180120.592Z_MSC_CitypageWeather_s0000458_en.xml",
+      "days": [
+        {
+          "date": "2026-12-05",
+          "highC": 10,
+          "lowC": 3
+        },
+        {
+          "date": "2026-12-06",
+          "highC": 10,
+          "lowC": 6
+        },
+        {
+          "date": "2026-12-07",
+          "highC": 6,
+          "lowC": -2
+        },
+        {
+          "date": "2026-12-08",
+          "highC": 5,
+          "lowC": 2
+        },
+        {
+          "date": "2026-12-09",
+          "highC": 5,
+          "lowC": 1
+        },
+        {
+          "date": "2026-12-10",
+          "highC": 5,
+          "lowC": 1
+        },
+        {
+          "date": "2026-12-11",
+          "highC": 4,
           "lowC": null
         }
       ]
