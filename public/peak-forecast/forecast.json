@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T13:41:44.748-05:00",
-  "datasetThrough": "2026-12-04",
+  "generatedAt": "2026-12-06T13:37:09.082-05:00",
+  "datasetThrough": "2026-12-05",
   "staleNote": null,
   "model": {
     "r2": 0.53,
@@ -58,20 +58,20 @@
   ],
   "predictedPeaks": [
     {
-      "date": "2026-12-18",
-      "daysOut": 13,
-      "weatherSource": "climatology+persistence",
-      "isForecastWeather": false,
+      "date": "2026-12-08",
+      "daysOut": 2,
+      "weatherSource": "eccc-citypage",
+      "isForecastWeather": true,
       "peakRiskDay": true,
       "predictedPeakHourStart": 21,
       "predictedPeakHourEnding": 22,
-      "predictedMw": 18498,
-      "tempC": -0.2,
-      "leadBucket": 14,
+      "predictedMw": 18485,
+      "tempC": 0,
+      "leadBucket": 3,
       "projectedRank": 6,
       "wouldRankTop5": false,
-      "probability": 0.02,
-      "peakPercentile": 0.88,
+      "probability": 0.03,
+      "peakPercentile": 0.84,
       "confidence": "high",
       "curtailmentWindows": [
         {
@@ -98,17 +98,17 @@
         "years": 6,
         "balancedTop5Recall": {
           "min": 0,
-          "mean": 0,
-          "max": 0
+          "mean": 0.07,
+          "max": 0.2
         },
         "top5DayRecall": {
           "min": 0,
-          "mean": 0,
-          "max": 0
+          "mean": 0.1,
+          "max": 0.2
         },
         "pooled": {
-          "dayRecall": 0,
-          "balancedRecall": 0,
+          "dayRecall": 0.1,
+          "balancedRecall": 0.07,
           "cpHourFilterSurvival": 0.7,
           "top5Days": 30,
           "actualTop5Hours": 30
@@ -116,15 +116,15 @@
       }
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "daysOut": 12,
       "weatherSource": "climatology+persistence",
       "isForecastWeather": false,
       "peakRiskDay": true,
       "predictedPeakHourStart": 21,
       "predictedPeakHourEnding": 22,
-      "predictedMw": 18464,
-      "tempC": 0.1,
+      "predictedMw": 18484,
+      "tempC": -0.1,
       "leadBucket": 14,
       "projectedRank": 6,
       "wouldRankTop5": false,
