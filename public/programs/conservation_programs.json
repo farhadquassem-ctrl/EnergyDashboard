@@ -1,6 +1,6 @@
 {
   "source": "Curated by the EnergyDashboard team from IESO Save on Energy, OEB, and Enbridge Gas program pages. Organized by use case — NOT a verbatim mirror. These are 2026 reference points; every 'keyDetail' is marked verify:true until the weekly refresh job reconciles it against source (scripts/programs/). Not affiliated with the IESO, OEB, or any utility.",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-08",
   "refreshCadence": "weekly",
   "programs": [
     {
@@ -79,7 +79,8 @@
         "label": "Open program page",
         "target": "https://www.saveonenergy.ca/homerenovationsavings"
       },
-      "verify": true
+      "verify": true,
+      "sourceChangedAt": "2026-12-08"
     },
     {
       "id": "peak-perks",
@@ -106,7 +107,7 @@
         "target": "https://www.saveonenergy.ca/en/For-Your-Home/Peak-Perks"
       },
       "verify": true,
-      "sourceChangedAt": "2026-11-30"
+      "sourceChangedAt": "2026-12-08"
     },
     {
       "id": "energy-affordability",
@@ -132,7 +133,8 @@
         "label": "Check eligibility",
         "target": "https://www.saveonenergy.ca/en/For-Your-Home/Energy-Affordability-Program"
       },
-      "verify": true
+      "verify": true,
+      "sourceChangedAt": "2026-12-08"
     },
     {
       "id": "retrofit-program",
@@ -160,7 +162,7 @@
         "target": "https://www.saveonenergy.ca/en/For-Business-and-Industry/Programs-and-incentives/Retrofit-Program"
       },
       "verify": true,
-      "sourceChangedAt": "2026-11-30"
+      "sourceChangedAt": "2026-12-08"
     },
     {
       "id": "ga-tracking",
@@ -212,19 +214,22 @@
         "target": "https://www.saveonenergy.ca/en/For-Business-and-Industry/Programs-and-incentives"
       },
       "verify": true,
-      "sourceChangedAt": "2026-11-30"
+      "sourceChangedAt": "2026-12-08"
     }
   ],
   "watch": {
-    "lastRun": "2026-11-30",
+    "lastRun": "2026-12-08",
     "changedPages": [
+      "https://www.saveonenergy.ca/homerenovationsavings",
       "https://www.saveonenergy.ca/en/For-Your-Home/Peak-Perks",
+      "https://www.saveonenergy.ca/en/For-Your-Home/Energy-Affordability-Program",
       "https://www.saveonenergy.ca/en/For-Business-and-Industry/Programs-and-incentives/Retrofit-Program",
-      "https://www.saveonenergy.ca/en/For-Business-and-Industry/Programs-and-incentives",
-      "https://www.saveonenergy.ca/News-and-Updates"
+      "https://www.saveonenergy.ca/en/For-Business-and-Industry/Programs-and-incentives"
     ],
     "changedPrograms": [
+      "home-renovation-savings",
       "peak-perks",
+      "energy-affordability",
       "retrofit-program",
       "small-business-peak-perks"
     ]
