@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T21:49:45.816Z",
+  "updatedAt": "2026-12-10T00:40:55.602Z",
   "models": [
     "ga-5cp-peak"
   ],
@@ -3555,9 +3555,9 @@
       "predictedAt": "2026-11-24T15:33:03.748-05:00",
       "predictedValue": 18467,
       "predictedProbability": 0.02,
-      "actualValue": null,
+      "actualValue": 19471,
       "actualHit": null,
-      "resolved": false,
+      "resolved": true,
       "leadTimeDays": 14,
       "weatherSource": "climatology+persistence",
       "tempC": 0
@@ -3568,9 +3568,9 @@
       "predictedAt": "2026-11-25T14:53:27.787-05:00",
       "predictedValue": 18526,
       "predictedProbability": 0.02,
-      "actualValue": null,
+      "actualValue": 19471,
       "actualHit": null,
-      "resolved": false,
+      "resolved": true,
       "leadTimeDays": 13,
       "weatherSource": "climatology+persistence",
       "tempC": -0.4
@@ -3581,9 +3581,9 @@
       "predictedAt": "2026-11-26T14:28:29.799-05:00",
       "predictedValue": 18530,
       "predictedProbability": 0.02,
-      "actualValue": null,
+      "actualValue": 19471,
       "actualHit": null,
-      "resolved": false,
+      "resolved": true,
       "leadTimeDays": 12,
       "weatherSource": "climatology+persistence",
       "tempC": -0.4
@@ -3594,9 +3594,9 @@
       "predictedAt": "2026-11-27T14:24:14.319-05:00",
       "predictedValue": 18495,
       "predictedProbability": 0.02,
-      "actualValue": null,
+      "actualValue": 19471,
       "actualHit": null,
-      "resolved": false,
+      "resolved": true,
       "leadTimeDays": 11,
       "weatherSource": "climatology+persistence",
       "tempC": -0.2
@@ -3607,9 +3607,9 @@
       "predictedAt": "2026-11-28T13:02:02.721-05:00",
       "predictedValue": 18485,
       "predictedProbability": 0.02,
-      "actualValue": null,
+      "actualValue": 19471,
       "actualHit": null,
-      "resolved": false,
+      "resolved": true,
       "leadTimeDays": 10,
       "weatherSource": "climatology+persistence",
       "tempC": -0.1
@@ -3620,9 +3620,9 @@
       "predictedAt": "2026-11-29T13:36:05.416-05:00",
       "predictedValue": 18426,
       "predictedProbability": 0.02,
-      "actualValue": null,
+      "actualValue": 19471,
       "actualHit": null,
-      "resolved": false,
+      "resolved": true,
       "leadTimeDays": 9,
       "weatherSource": "climatology+persistence",
       "tempC": 0.4
@@ -3633,9 +3633,9 @@
       "predictedAt": "2026-12-06T13:37:09.082-05:00",
       "predictedValue": 18485,
       "predictedProbability": 0.03,
-      "actualValue": null,
+      "actualValue": 19471,
       "actualHit": null,
-      "resolved": false,
+      "resolved": true,
       "leadTimeDays": 2,
       "weatherSource": "eccc-citypage",
       "tempC": 0
@@ -3824,6 +3824,19 @@
     },
     {
       "modelName": "ga-5cp-peak",
+      "targetDate": "2026-12-18",
+      "predictedAt": "2026-12-09T19:40:55.150-05:00",
+      "predictedValue": 18501,
+      "predictedProbability": 0.02,
+      "actualValue": null,
+      "actualHit": null,
+      "resolved": false,
+      "leadTimeDays": 9,
+      "weatherSource": "climatology+persistence",
+      "tempC": -0.2
+    },
+    {
+      "modelName": "ga-5cp-peak",
       "targetDate": "2026-12-21",
       "predictedAt": "2026-12-07T18:41:38.250-05:00",
       "predictedValue": 18524,
@@ -3847,6 +3860,19 @@
       "leadTimeDays": 13,
       "weatherSource": "climatology+persistence",
       "tempC": -0.2
+    },
+    {
+      "modelName": "ga-5cp-peak",
+      "targetDate": "2026-12-21",
+      "predictedAt": "2026-12-09T19:40:55.150-05:00",
+      "predictedValue": 18535,
+      "predictedProbability": 0.02,
+      "actualValue": null,
+      "actualHit": null,
+      "resolved": false,
+      "leadTimeDays": 12,
+      "weatherSource": "climatology+persistence",
+      "tempC": -0.4
     },
     {
       "modelName": "ga-5cp-peak",
