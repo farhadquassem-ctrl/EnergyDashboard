@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T19:40:55.150-05:00",
-  "datasetThrough": "2026-12-08",
+  "generatedAt": "2026-12-10T22:07:42.817-05:00",
+  "datasetThrough": "2026-12-09",
   "staleNote": null,
   "model": {
     "r2": 0.53,
-    "trainRows": 16398
+    "trainRows": 16410
   },
   "basePeriod": {
     "start": "2026-05-01",
@@ -58,20 +58,20 @@
   ],
   "predictedPeaks": [
     {
-      "date": "2026-12-21",
-      "daysOut": 12,
-      "weatherSource": "climatology+persistence",
-      "isForecastWeather": false,
+      "date": "2026-12-16",
+      "daysOut": 6,
+      "weatherSource": "eccc-citypage (low filled from climo span)",
+      "isForecastWeather": true,
       "peakRiskDay": true,
       "predictedPeakHourStart": 21,
       "predictedPeakHourEnding": 22,
-      "predictedMw": 18535,
-      "tempC": -0.4,
-      "leadBucket": 14,
+      "predictedMw": 18844,
+      "tempC": -2.7,
+      "leadBucket": 7,
       "projectedRank": 6,
       "wouldRankTop5": false,
-      "probability": 0.02,
-      "peakPercentile": 0.89,
+      "probability": 0.01,
+      "peakPercentile": 0.94,
       "confidence": "high",
       "curtailmentWindows": [
         {
@@ -98,37 +98,37 @@
         "years": 6,
         "balancedTop5Recall": {
           "min": 0,
-          "mean": 0,
-          "max": 0
+          "mean": 0.03,
+          "max": 0.2
         },
         "top5DayRecall": {
           "min": 0,
-          "mean": 0,
-          "max": 0
+          "mean": 0.03,
+          "max": 0.2
         },
         "pooled": {
-          "dayRecall": 0,
-          "balancedRecall": 0,
-          "cpHourFilterSurvival": 0.7,
+          "dayRecall": 0.03,
+          "balancedRecall": 0.03,
+          "cpHourFilterSurvival": 0.6,
           "top5Days": 30,
           "actualTop5Hours": 30
         }
       }
     },
     {
-      "date": "2026-12-18",
-      "daysOut": 9,
-      "weatherSource": "climatology+persistence",
-      "isForecastWeather": false,
+      "date": "2026-12-15",
+      "daysOut": 5,
+      "weatherSource": "eccc-citypage",
+      "isForecastWeather": true,
       "peakRiskDay": true,
       "predictedPeakHourStart": 21,
       "predictedPeakHourEnding": 22,
-      "predictedMw": 18501,
-      "tempC": -0.2,
-      "leadBucket": 14,
+      "predictedMw": 18565,
+      "tempC": -0.6,
+      "leadBucket": 7,
       "projectedRank": 6,
       "wouldRankTop5": false,
-      "probability": 0.02,
+      "probability": 0.01,
       "peakPercentile": 0.89,
       "confidence": "high",
       "curtailmentWindows": [
@@ -156,18 +156,18 @@
         "years": 6,
         "balancedTop5Recall": {
           "min": 0,
-          "mean": 0,
-          "max": 0
+          "mean": 0.03,
+          "max": 0.2
         },
         "top5DayRecall": {
           "min": 0,
-          "mean": 0,
-          "max": 0
+          "mean": 0.03,
+          "max": 0.2
         },
         "pooled": {
-          "dayRecall": 0,
-          "balancedRecall": 0,
-          "cpHourFilterSurvival": 0.7,
+          "dayRecall": 0.03,
+          "balancedRecall": 0.03,
+          "cpHourFilterSurvival": 0.6,
           "top5Days": 30,
           "actualTop5Hours": 30
         }
