@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T03:05:49.112Z",
+  "updatedAt": "2026-12-13T01:53:23.674Z",
   "models": [
     "ga-5cp-peak"
   ],
@@ -3659,9 +3659,9 @@
       "predictedAt": "2026-11-29T13:36:05.416-05:00",
       "predictedValue": 18429,
       "predictedProbability": 0.02,
-      "actualValue": null,
+      "actualValue": 16453,
       "actualHit": null,
-      "resolved": false,
+      "resolved": true,
       "leadTimeDays": 12,
       "weatherSource": "climatology+persistence",
       "tempC": 0.3
@@ -3672,9 +3672,9 @@
       "predictedAt": "2026-11-30T18:12:26.831-05:00",
       "predictedValue": 18396,
       "predictedProbability": 0.02,
-      "actualValue": null,
+      "actualValue": 16453,
       "actualHit": null,
-      "resolved": false,
+      "resolved": true,
       "leadTimeDays": 11,
       "weatherSource": "climatology+persistence",
       "tempC": 0.6
@@ -3772,6 +3772,19 @@
     },
     {
       "modelName": "ga-5cp-peak",
+      "targetDate": "2026-12-16",
+      "predictedAt": "2026-12-12T20:53:23.294-05:00",
+      "predictedValue": 18905,
+      "predictedProbability": 0.01,
+      "actualValue": null,
+      "actualHit": null,
+      "resolved": false,
+      "leadTimeDays": 4,
+      "weatherSource": "eccc-citypage",
+      "tempC": -3.1
+    },
+    {
+      "modelName": "ga-5cp-peak",
       "targetDate": "2026-12-17",
       "predictedAt": "2026-12-03T07:23:04.340-05:00",
       "predictedValue": 18509,
@@ -3821,6 +3834,19 @@
       "leadTimeDays": 6,
       "weatherSource": "eccc-citypage (low filled from climo span)",
       "tempC": -1.6
+    },
+    {
+      "modelName": "ga-5cp-peak",
+      "targetDate": "2026-12-17",
+      "predictedAt": "2026-12-12T20:53:23.294-05:00",
+      "predictedValue": 18648,
+      "predictedProbability": 0.01,
+      "actualValue": null,
+      "actualHit": null,
+      "resolved": false,
+      "leadTimeDays": 5,
+      "weatherSource": "eccc-citypage",
+      "tempC": -1.2
     },
     {
       "modelName": "ga-5cp-peak",

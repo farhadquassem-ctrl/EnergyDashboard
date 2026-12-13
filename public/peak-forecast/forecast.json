@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T22:05:48.664-05:00",
-  "datasetThrough": "2026-12-10",
+  "generatedAt": "2026-12-12T20:53:23.294-05:00",
+  "datasetThrough": "2026-12-11",
   "staleNote": null,
   "model": {
     "r2": 0.53,
@@ -59,7 +59,7 @@
   "predictedPeaks": [
     {
       "date": "2026-12-16",
-      "daysOut": 5,
+      "daysOut": 4,
       "weatherSource": "eccc-citypage",
       "isForecastWeather": true,
       "peakRiskDay": true,
@@ -117,19 +117,19 @@
     },
     {
       "date": "2026-12-17",
-      "daysOut": 6,
-      "weatherSource": "eccc-citypage (low filled from climo span)",
+      "daysOut": 5,
+      "weatherSource": "eccc-citypage",
       "isForecastWeather": true,
       "peakRiskDay": true,
       "predictedPeakHourStart": 21,
       "predictedPeakHourEnding": 22,
-      "predictedMw": 18703,
-      "tempC": -1.6,
+      "predictedMw": 18648,
+      "tempC": -1.2,
       "leadBucket": 7,
       "projectedRank": 6,
       "wouldRankTop5": false,
       "probability": 0.01,
-      "peakPercentile": 0.92,
+      "peakPercentile": 0.91,
       "confidence": "high",
       "curtailmentWindows": [
         {
