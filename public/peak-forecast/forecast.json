@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T02:26:15.444-05:00",
-  "datasetThrough": "2026-12-13",
+  "generatedAt": "2026-12-15T23:42:12.514-05:00",
+  "datasetThrough": "2026-12-14",
   "staleNote": null,
   "model": {
-    "r2": 0.53,
-    "trainRows": 16456
+    "r2": 0.52,
+    "trainRows": 16468
   },
   "basePeriod": {
     "start": "2026-05-01",
@@ -58,20 +58,20 @@
   ],
   "predictedPeaks": [
     {
-      "date": "2026-12-18",
-      "daysOut": 3,
+      "date": "2026-12-16",
+      "daysOut": 1,
       "weatherSource": "eccc-citypage",
       "isForecastWeather": true,
       "peakRiskDay": true,
       "predictedPeakHourStart": 21,
       "predictedPeakHourEnding": 22,
-      "predictedMw": 18846,
-      "tempC": -2.7,
+      "predictedMw": 18803,
+      "tempC": -2.3,
       "leadBucket": 3,
       "projectedRank": 6,
       "wouldRankTop5": false,
       "probability": 0.03,
-      "peakPercentile": 0.91,
+      "peakPercentile": 0.9,
       "confidence": "high",
       "curtailmentWindows": [
         {
@@ -116,20 +116,20 @@
       }
     },
     {
-      "date": "2026-12-16",
-      "daysOut": 1,
+      "date": "2026-12-18",
+      "daysOut": 3,
       "weatherSource": "eccc-citypage",
       "isForecastWeather": true,
       "peakRiskDay": true,
       "predictedPeakHourStart": 21,
       "predictedPeakHourEnding": 22,
-      "predictedMw": 18714,
-      "tempC": -1.7,
+      "predictedMw": 18584,
+      "tempC": -0.8,
       "leadBucket": 3,
       "projectedRank": 6,
       "wouldRankTop5": false,
       "probability": 0.03,
-      "peakPercentile": 0.89,
+      "peakPercentile": 0.86,
       "confidence": "high",
       "curtailmentWindows": [
         {
