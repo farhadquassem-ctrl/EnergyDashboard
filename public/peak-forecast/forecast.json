@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T23:42:12.514-05:00",
-  "datasetThrough": "2026-12-14",
+  "generatedAt": "2026-12-16T14:50:24.044-05:00",
+  "datasetThrough": "2026-12-15",
   "staleNote": null,
   "model": {
     "r2": 0.52,
-    "trainRows": 16468
+    "trainRows": 16480
   },
   "basePeriod": {
     "start": "2026-05-01",
@@ -58,20 +58,20 @@
   ],
   "predictedPeaks": [
     {
-      "date": "2026-12-16",
-      "daysOut": 1,
+      "date": "2026-12-18",
+      "daysOut": 2,
       "weatherSource": "eccc-citypage",
       "isForecastWeather": true,
       "peakRiskDay": true,
       "predictedPeakHourStart": 21,
       "predictedPeakHourEnding": 22,
-      "predictedMw": 18803,
-      "tempC": -2.3,
+      "predictedMw": 18869,
+      "tempC": -2.9,
       "leadBucket": 3,
       "projectedRank": 6,
       "wouldRankTop5": false,
       "probability": 0.03,
-      "peakPercentile": 0.9,
+      "peakPercentile": 0.91,
       "confidence": "high",
       "curtailmentWindows": [
         {
@@ -116,20 +116,20 @@
       }
     },
     {
-      "date": "2026-12-18",
-      "daysOut": 3,
-      "weatherSource": "eccc-citypage",
-      "isForecastWeather": true,
+      "date": "2026-12-30",
+      "daysOut": 14,
+      "weatherSource": "climatology+persistence",
+      "isForecastWeather": false,
       "peakRiskDay": true,
       "predictedPeakHourStart": 21,
       "predictedPeakHourEnding": 22,
-      "predictedMw": 18584,
-      "tempC": -0.8,
-      "leadBucket": 3,
+      "predictedMw": 18555,
+      "tempC": -0.5,
+      "leadBucket": 14,
       "projectedRank": 6,
       "wouldRankTop5": false,
-      "probability": 0.03,
-      "peakPercentile": 0.86,
+      "probability": 0.02,
+      "peakPercentile": 0.9,
       "confidence": "high",
       "curtailmentWindows": [
         {
@@ -156,17 +156,17 @@
         "years": 6,
         "balancedTop5Recall": {
           "min": 0,
-          "mean": 0.07,
-          "max": 0.2
+          "mean": 0,
+          "max": 0
         },
         "top5DayRecall": {
           "min": 0,
-          "mean": 0.1,
-          "max": 0.2
+          "mean": 0,
+          "max": 0
         },
         "pooled": {
-          "dayRecall": 0.1,
-          "balancedRecall": 0.07,
+          "dayRecall": 0,
+          "balancedRecall": 0,
           "cpHourFilterSurvival": 0.7,
           "top5Days": 30,
           "actualTop5Hours": 30
