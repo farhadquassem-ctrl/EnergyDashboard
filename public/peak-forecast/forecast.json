@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T10:25:24.029-05:00",
-  "datasetThrough": "2026-12-18",
+  "generatedAt": "2026-12-20T10:41:51.252-05:00",
+  "datasetThrough": "2026-12-19",
   "staleNote": null,
   "model": {
     "r2": 0.52,
-    "trainRows": 16516
+    "trainRows": 16528
   },
   "basePeriod": {
     "start": "2026-05-01",
@@ -58,20 +58,20 @@
   ],
   "predictedPeaks": [
     {
-      "date": "2026-12-31",
-      "daysOut": 12,
+      "date": "2026-12-28",
+      "daysOut": 8,
       "weatherSource": "climatology+persistence",
       "isForecastWeather": false,
       "peakRiskDay": true,
       "predictedPeakHourStart": 21,
       "predictedPeakHourEnding": 22,
-      "predictedMw": 18548,
-      "tempC": -0.4,
+      "predictedMw": 18640,
+      "tempC": -1.2,
       "leadBucket": 14,
       "projectedRank": 6,
       "wouldRankTop5": false,
       "probability": 0.01,
-      "peakPercentile": 0.9,
+      "peakPercentile": 0.91,
       "confidence": "high",
       "curtailmentWindows": [
         {
@@ -116,20 +116,20 @@
       }
     },
     {
-      "date": "2026-12-30",
-      "daysOut": 11,
+      "date": "2026-12-29",
+      "daysOut": 9,
       "weatherSource": "climatology+persistence",
       "isForecastWeather": false,
       "peakRiskDay": true,
       "predictedPeakHourStart": 21,
       "predictedPeakHourEnding": 22,
-      "predictedMw": 18544,
-      "tempC": -0.4,
+      "predictedMw": 18629,
+      "tempC": -1,
       "leadBucket": 14,
       "projectedRank": 6,
       "wouldRankTop5": false,
       "probability": 0.01,
-      "peakPercentile": 0.9,
+      "peakPercentile": 0.91,
       "confidence": "high",
       "curtailmentWindows": [
         {
