@@ -1,6 +1,6 @@
 {
   "source": "Curated by the EnergyDashboard team from IESO Save on Energy, OEB, and Enbridge Gas program pages. Organized by use case — NOT a verbatim mirror. These are 2026 reference points; every 'keyDetail' is marked verify:true until the weekly refresh job reconciles it against source (scripts/programs/). Not affiliated with the IESO, OEB, or any utility.",
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-21",
   "refreshCadence": "weekly",
   "programs": [
     {
@@ -107,7 +107,7 @@
         "target": "https://www.saveonenergy.ca/en/For-Your-Home/Peak-Perks"
       },
       "verify": true,
-      "sourceChangedAt": "2026-12-15"
+      "sourceChangedAt": "2026-12-21"
     },
     {
       "id": "energy-affordability",
@@ -218,14 +218,12 @@
     }
   ],
   "watch": {
-    "lastRun": "2026-12-15",
+    "lastRun": "2026-12-21",
     "changedPages": [
-      "https://www.saveonenergy.ca/en/For-Your-Home/Peak-Perks",
-      "https://www.saveonenergy.ca/en/For-Your-Home/Energy-Affordability-Program"
+      "https://www.saveonenergy.ca/en/For-Your-Home/Peak-Perks"
     ],
     "changedPrograms": [
-      "peak-perks",
-      "energy-affordability"
+      "peak-perks"
     ]
   }
 }
