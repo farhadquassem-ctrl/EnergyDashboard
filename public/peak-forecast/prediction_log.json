@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T15:41:51.571Z",
+  "updatedAt": "2026-12-22T17:28:13.253Z",
   "models": [
     "ga-5cp-peak"
   ],
@@ -4023,9 +4023,9 @@
       "predictedAt": "2026-12-07T18:41:38.250-05:00",
       "predictedValue": 18524,
       "predictedProbability": 0.02,
-      "actualValue": null,
+      "actualValue": 19776,
       "actualHit": null,
-      "resolved": false,
+      "resolved": true,
       "leadTimeDays": 14,
       "weatherSource": "climatology+persistence",
       "tempC": -0.3
@@ -4036,9 +4036,9 @@
       "predictedAt": "2026-12-08T16:49:45.497-05:00",
       "predictedValue": 18512,
       "predictedProbability": 0.02,
-      "actualValue": null,
+      "actualValue": 19776,
       "actualHit": null,
-      "resolved": false,
+      "resolved": true,
       "leadTimeDays": 13,
       "weatherSource": "climatology+persistence",
       "tempC": -0.2
@@ -4049,9 +4049,9 @@
       "predictedAt": "2026-12-09T19:40:55.150-05:00",
       "predictedValue": 18535,
       "predictedProbability": 0.02,
-      "actualValue": null,
+      "actualValue": 19776,
       "actualHit": null,
-      "resolved": false,
+      "resolved": true,
       "leadTimeDays": 12,
       "weatherSource": "climatology+persistence",
       "tempC": -0.4
@@ -4172,6 +4172,32 @@
       "leadTimeDays": 12,
       "weatherSource": "climatology+persistence",
       "tempC": -0.4
+    },
+    {
+      "modelName": "ga-5cp-peak",
+      "targetDate": "2027-01-04",
+      "predictedAt": "2026-12-22T12:28:12.794-05:00",
+      "predictedValue": 18645,
+      "predictedProbability": 0.01,
+      "actualValue": null,
+      "actualHit": null,
+      "resolved": false,
+      "leadTimeDays": 13,
+      "weatherSource": "climatology+persistence",
+      "tempC": -1.1
+    },
+    {
+      "modelName": "ga-5cp-peak",
+      "targetDate": "2027-01-05",
+      "predictedAt": "2026-12-22T12:28:12.794-05:00",
+      "predictedValue": 18671,
+      "predictedProbability": 0.01,
+      "actualValue": null,
+      "actualHit": null,
+      "resolved": false,
+      "leadTimeDays": 14,
+      "weatherSource": "climatology+persistence",
+      "tempC": -1.3
     }
   ]
 }
