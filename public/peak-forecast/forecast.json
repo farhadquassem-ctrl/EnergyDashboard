@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T12:13:35.541-05:00",
-  "datasetThrough": "2026-12-22",
+  "generatedAt": "2026-12-24T12:06:26.072-05:00",
+  "datasetThrough": "2026-12-23",
   "staleNote": null,
   "model": {
     "r2": 0.52,
-    "trainRows": 16564
+    "trainRows": 16571
   },
   "basePeriod": {
     "start": "2026-05-01",
@@ -58,20 +58,20 @@
   ],
   "predictedPeaks": [
     {
-      "date": "2027-01-06",
-      "daysOut": 14,
-      "weatherSource": "climatology+persistence",
-      "isForecastWeather": false,
+      "date": "2026-12-29",
+      "daysOut": 5,
+      "weatherSource": "eccc-citypage",
+      "isForecastWeather": true,
       "peakRiskDay": true,
       "predictedPeakHourStart": 21,
       "predictedPeakHourEnding": 22,
-      "predictedMw": 18686,
-      "tempC": -1.5,
-      "leadBucket": 14,
+      "predictedMw": 18781,
+      "tempC": -2.1,
+      "leadBucket": 7,
       "projectedRank": 6,
       "wouldRankTop5": false,
       "probability": 0.01,
-      "peakPercentile": 0.92,
+      "peakPercentile": 0.93,
       "confidence": "high",
       "curtailmentWindows": [
         {
@@ -98,38 +98,38 @@
         "years": 6,
         "balancedTop5Recall": {
           "min": 0,
-          "mean": 0,
-          "max": 0
+          "mean": 0.03,
+          "max": 0.2
         },
         "top5DayRecall": {
           "min": 0,
-          "mean": 0,
-          "max": 0
+          "mean": 0.03,
+          "max": 0.2
         },
         "pooled": {
-          "dayRecall": 0,
-          "balancedRecall": 0,
-          "cpHourFilterSurvival": 0.7,
+          "dayRecall": 0.03,
+          "balancedRecall": 0.03,
+          "cpHourFilterSurvival": 0.6,
           "top5Days": 30,
           "actualTop5Hours": 30
         }
       }
     },
     {
-      "date": "2027-01-05",
-      "daysOut": 13,
+      "date": "2027-01-07",
+      "daysOut": 14,
       "weatherSource": "climatology+persistence",
       "isForecastWeather": false,
       "peakRiskDay": true,
       "predictedPeakHourStart": 21,
       "predictedPeakHourEnding": 22,
-      "predictedMw": 18662,
-      "tempC": -1.2,
+      "predictedMw": 18720,
+      "tempC": -1.8,
       "leadBucket": 14,
       "projectedRank": 6,
       "wouldRankTop5": false,
       "probability": 0.01,
-      "peakPercentile": 0.92,
+      "peakPercentile": 0.93,
       "confidence": "high",
       "curtailmentWindows": [
         {
