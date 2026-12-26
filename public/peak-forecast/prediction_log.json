@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T17:08:36.290Z",
+  "updatedAt": "2026-12-26T16:05:18.176Z",
   "models": [
     "ga-5cp-peak"
   ],
@@ -4201,6 +4201,19 @@
     },
     {
       "modelName": "ga-5cp-peak",
+      "targetDate": "2026-12-30",
+      "predictedAt": "2026-12-26T11:05:17.847-05:00",
+      "predictedValue": 18984,
+      "predictedProbability": 0.01,
+      "actualValue": null,
+      "actualHit": null,
+      "resolved": false,
+      "leadTimeDays": 4,
+      "weatherSource": "eccc-citypage",
+      "tempC": -3.7
+    },
+    {
+      "modelName": "ga-5cp-peak",
       "targetDate": "2026-12-31",
       "predictedAt": "2026-12-19T10:25:24.029-05:00",
       "predictedValue": 18548,
@@ -4211,6 +4224,19 @@
       "leadTimeDays": 12,
       "weatherSource": "climatology+persistence",
       "tempC": -0.4
+    },
+    {
+      "modelName": "ga-5cp-peak",
+      "targetDate": "2026-12-31",
+      "predictedAt": "2026-12-26T11:05:17.847-05:00",
+      "predictedValue": 19016,
+      "predictedProbability": 0.01,
+      "actualValue": null,
+      "actualHit": null,
+      "resolved": false,
+      "leadTimeDays": 5,
+      "weatherSource": "eccc-citypage",
+      "tempC": -3.9
     },
     {
       "modelName": "ga-5cp-peak",
