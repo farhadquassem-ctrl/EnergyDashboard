@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T16:52:04.673Z",
+  "updatedAt": "2026-12-28T20:40:59.739Z",
   "models": [
     "ga-5cp-peak"
   ],
@@ -4328,6 +4328,32 @@
       "leadTimeDays": 12,
       "weatherSource": "climatology+persistence",
       "tempC": -2.5
+    },
+    {
+      "modelName": "ga-5cp-peak",
+      "targetDate": "2027-01-08",
+      "predictedAt": "2026-12-28T15:40:59.393-05:00",
+      "predictedValue": 18819,
+      "predictedProbability": 0.01,
+      "actualValue": null,
+      "actualHit": null,
+      "resolved": false,
+      "leadTimeDays": 11,
+      "weatherSource": "climatology+persistence",
+      "tempC": -2.5
+    },
+    {
+      "modelName": "ga-5cp-peak",
+      "targetDate": "2027-01-11",
+      "predictedAt": "2026-12-28T15:40:59.393-05:00",
+      "predictedValue": 18855,
+      "predictedProbability": 0.01,
+      "actualValue": null,
+      "actualHit": null,
+      "resolved": false,
+      "leadTimeDays": 14,
+      "weatherSource": "climatology+persistence",
+      "tempC": -2.8
     }
   ]
 }
